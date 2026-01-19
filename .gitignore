@@ -1,0 +1,49 @@
+# VidaraBot .gitignore
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual Environment
+venv/
+env/
+ENV/
+
+# Configuration & Secrets
+.env
+.env.backup
+.env.local
+
+# Database
+*.sqlite
+*.db
+
+# Logs
+*.log
+logs/
+
+# Local Downloads Temporary Folder
+downloads/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
